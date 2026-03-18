@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../Css/style.css" />
+    <link rel="stylesheet" href="../Css/dashboard.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main class="app-shell">
+      <!-- sidebar -->
+      <aside>
+        <div class="profile">
+          <div class="pro">
+            <img
+              src="../img/me.jpg"
+              alt=""
+            />
+            <div class="txt">
+              <h3>Vorng Sovannreach</h3>
+              <p>vannreach@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="navbar">
+          <ul>
+            <li>
+              <a class="active" href="#"><i class="fa-solid fa-chart-bar"></i> Dashboard</a>
+            </li>
+            <li>
+              <a href="./product.html"><i class="fa-solid fa-box"></i> Products</a>
+            </li>
+            <li>
+              <a href="./categories.html"><i class="fa-solid fa-list"></i> Categories</a>
+            </li>
+            <li>
+              <a href="./order.html"><i class="fa-solid fa-shopping-cart"></i> Order</a>
+            </li>
+            <li>
+              <a href="./user.html"><i class="fa-solid fa-users"></i> User</a>
+            </li>
+            <li>
+              <a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Log out</a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+      <!-- main content -->
+      <section class="main-content dashboard-page">
+        <header class="dashboard-header">
+          <div>
+            <h2 class="page-title">Dashboard</h2>
+            <p class="muted">A quick control room for products, categories, users, and orders.</p>
+          </div>
+          <button id="refresh-dashboard" type="button">
+            
+          </button>
+        </header>
+
+        <section class="dashboard-grid" id="summary-grid">
+          <article class="stat-card">
+            <div class="stat-icon products">
+              <i class="fa-solid fa-box"></i>
+            </div>
+            <div>
+              <p>Products</p>
+              <h3 id="product-count">0</h3>
+              <a class="card-link" href="./product.html"><i class="fa-solid fa-arrow-right"></i> Manage</a>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon categories">
+              <i class="fa-solid fa-list"></i>
+            </div>
+            <div>
+              <p>Categories</p>
+              <h3 id="category-count">0</h3>
+              <a class="card-link" href="./categories.html"><i class="fa-solid fa-arrow-right"></i> Manage</a>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon users">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div>
+              <p>Users</p>
+              <h3 id="user-count">0</h3>
+              <a class="card-link" href="./user.html"><i class="fa-solid fa-arrow-right"></i> Manage</a>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon orders">
+              <i class="fa-solid fa-shopping-cart"></i>
+            </div>
+            <div>
+              <p>Orders</p>
+              <h3 id="order-count">0</h3>
+              <a class="card-link" href="./order.html"><i class="fa-solid fa-arrow-right"></i> Manage</a>
+            </div>
+          </article>
+        </section>
+
+        <section class="history-grid">
+          <article class="history-panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-receipt"></i> Recent order products</h3>
+              <a class="card-link" href="./order.html">
+                <i class="fa-solid fa-arrow-right"></i> Manage
+              </a>
+            </div>
+            <ul class="history-list" id="recent-order-products"></ul>
+          </article>
+          <article class="history-panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-user-plus"></i> Recent users</h3>
+              <a class="card-link" href="./user.html">
+                <i class="fa-solid fa-arrow-right"></i> Manage
+              </a>
+            </div>
+            <ul class="history-list" id="recent-users"></ul>
+          </article>
+        </section>
+      </section>
+    </main>
+    <script src="../js/dashboard.js" defer></script>
+    <script src="../js/logout.js"></script>
+  </body>
+</html>

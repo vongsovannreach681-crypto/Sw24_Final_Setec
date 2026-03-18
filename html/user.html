@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Users - Admin</title>
+    <link rel="stylesheet" href="../Css/style.css" />
+    <link rel="stylesheet" href="../Css/dashboard.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside>
+        <div class="profile">
+          <div class="pro">
+            <img
+              src="../img/me.jpg"
+              alt="Admin avatar"
+            />
+            <div class="txt">
+              <h3>Vorng Sovannreach</h3>
+              <p>vannreach@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <nav class="navbar">
+          <ul>
+            <li>
+              <a href="./dashboard.html"><i class="fa-solid fa-chart-bar"></i> Dashboard</a>
+            </li>
+            <li>
+              <a href="./product.html"><i class="fa-solid fa-box"></i> Products</a>
+            </li>
+            <li>
+              <a href="./categories.html"><i class="fa-solid fa-list"></i> Categories</a>
+            </li>
+            <li>
+              <a href="./order.html"><i class="fa-solid fa-shopping-cart"></i> Order</a>
+            </li>
+            <li>
+              <a class="active" href="./user.html"><i class="fa-solid fa-users"></i> User</a>
+            </li>
+            <li>
+              <a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Log out</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <section class="main-content">
+        <h2 class="page-title">Users</h2>
+        <p class="muted">Create, edit, and manage user accounts in the admin system.</p>
+
+        <div class="toolbar">
+          <div></div>
+          <button id="open-form-btn" type="button"><i class="fa-solid fa-plus"></i> Add User</button>
+        </div>
+
+          <form id="user-form" class="product-form hidden">
+          <input type="hidden" id="user-id" value="" />
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input id="full-name" name="full-name" required placeholder="Dara Chan" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="dara@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required placeholder="+855 12 345 678" />
+          </div>
+          <div class="form-group">
+            <label for="image">Image URL</label>
+            <input
+              id="image"
+              name="image"
+              type="url"
+              placeholder="https://example.com/avatar.jpg"
+              required
+            />
+          </div>
+          <div class="form-actions">
+            <button type="submit" id="save-user-btn" class="btn-save">
+              <i class="fa-solid fa-floppy-disk"></i> Save
+            </button>
+            <button type="button" id="cancel-user-btn" class="btn-cancel">
+              <i class="fa-solid fa-xmark"></i> Cancel
+            </button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table class="product-table" id="user-table">
+            <thead>
+              <tr>
+                <th style="width: 120px">ID</th>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th style="width: 120px">Image</th>
+                <th style="width: 150px">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="user-table-body">
+              <tr>
+                <td colspan="6" class="empty">No users yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/user.js" defer></script>
+    <script src="../js/logout.js"></script>
+  </body>
+</html>
+

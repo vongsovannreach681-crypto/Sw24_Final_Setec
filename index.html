@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./Css/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Moul&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="main-content">
+            <img src="./img/image.png" alt="Setec Logo" >
+            <!-- <h3 class="kh">វិទ្យាស្ថានសុីតិក</h3>
+            <h3 class="en">Setec Institute</h3> -->
+        </div>
+        <button onclick="OpenLogin()">Log in <i class="fa-solid fa-user"></i></button>
+    </header>
+    <main>
+        <!-- login -->
+        <div class="login" id="signin" style="display: none;">
+             <span onclick="CloseLogin()"><i style="font-size: 25px; margin-left: 680px; cursor: pointer; color: var(--primary-color);" class="fa-solid fa-circle-xmark"></i></span>
+            <form id="navigationForm">
+                <div class="imgf">
+                    <img src="./img/password.gif" alt="" width="350px">
+                    <p>Don't have an account? <span id="rigester">Register</span></p>
+                </div>
+                <div class="content">
+                    <h2 style="margin-left: -50px;">Login</h2>
+
+                    <label for="emailLoign" id="">Email</label> <br>
+                    <input type="email" id="emailLogin" placeholder="Enter your email" required>
+                    <p id="valForEmail2"></p>
+
+                    <label for="passwordLogin">Password</label>
+                    <input type="password" id="passwordLogin" placeholder="Enter your password" required>
+                    <i class="fa-solid fa-eye" id="togglePassword"></i>
+                    <p id="valForPassword"></p>
+                    <div class="btnCon">
+                        <button type="button" onclick="LoginBtn()">Login</button>
+                        <button type="reset" onclick="reset1()">Reset</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <!-- register -->
+        <div class="login" id="Signup" style="display: none;">
+            <span onclick="CloseRegi()"><i style="font-size: 25px; margin-left: 680px; cursor: pointer; color: var(--primary-color);" class="fa-solid fa-circle-xmark"></i></span>
+            <form >
+                <div class="imgf">
+                    <img src="./img/forregi.gif" alt="" width="350px">
+                    <p>Already have an account ? <span id="login">Sign in</span></p>
+                </div>
+                <div class="content">
+                    <h2 style="margin-left: -50px;">Register</h2>
+                    <label id="laemail" for="emailSignUp">Email</label> <br>   
+                    <input type="email" id="emailSignUp" placeholder="Enter your email" required>
+                    <p id="valForEmail"></p>
+
+                    <label id="laPassword" for="passwordSignUp" >Password</label>
+                    <input type="password" id="passwordSignUp" placeholder="Enter your password" required>
+                    <i class="fa-solid fa-eye" id="togglePassword2"></i> 
+                    <p id="valForPassword2"></p>
+
+                    <label id="laConfirm" for="ConfirmpasswordLogin">ConfirmPassword</label>
+                    <input type="password" id="ConfirmpasswordLogin" placeholder="Enter your password" required>
+                    <i class="fa-solid fa-eye" id="togglePassword3"></i> 
+                    <p id="valForConfirmPassword2"></p>
+                    <div class="btnCon">
+                        <button type="button"  onclick="BtnRegi()">Sign in</button>
+                        <button type="reset" onclick="reset1()">Reset</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="./js/Login.js"></script>
+</body>
+</html>

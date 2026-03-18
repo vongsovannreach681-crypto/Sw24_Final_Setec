@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories - Admin</title>
+    <link rel="stylesheet" href="../Css/style.css" />
+    <link rel="stylesheet" href="../Css/dashboard.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside>
+        <div class="profile">
+          <div class="pro">
+            <img
+              src="../img/me.jpg"
+              alt="Admin avatar"
+            />
+            <div class="txt">
+              <h3>Vorng Sovannreach</h3>
+              <p>vannreach@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <nav class="navbar">
+          <ul>
+            <li>
+              <a href="./dashboard.html"><i class="fa-solid fa-chart-bar"></i> Dashboard</a>
+            </li>
+            <li>
+              <a href="./product.html"><i class="fa-solid fa-box"></i> Products</a>
+            </li>
+            <li>
+              <a class="active" href="./categories.html"><i class="fa-solid fa-list"></i> Categories</a>
+            </li>
+            <li>
+              <a href="./order.html"><i class="fa-solid fa-shopping-cart"></i> Order</a>
+            </li>
+            <li>
+              <a href="./user.html"><i class="fa-solid fa-users"></i> User</a>
+            </li>
+            <li>
+              <a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Log out</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <section class="main-content">
+        <h2 class="page-title">Categories</h2>
+        <p class="muted">Create categories first, then use them in the Products form.</p>
+
+        <div class="toolbar">
+          <div></div>
+          <button id="open-form-btn" type="button"><i class="fa-solid fa-plus"></i> Add Category</button>
+        </div>
+
+        <form id="category-form" class="product-form hidden">
+          <input type="hidden" id="category-id" value="" />
+          <div class="form-group">
+            <label for="category-name">Category Name</label>
+            <input id="category-name" name="category-name" required placeholder="Food" />
+          </div>
+          <div class="form-actions">
+            <button type="submit" id="save-category-btn" class="btn-save">
+              <i class="fa-solid fa-floppy-disk"></i> Save
+            </button>
+            <button type="button" id="cancel-category-btn" class="btn-cancel">
+              <i class="fa-solid fa-xmark"></i> Cancel
+            </button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table class="product-table" id="category-table">
+            <thead>
+              <tr>
+                <th style="width: 120px">ID</th>
+                <th>Category Name</th>
+                <th style="width: 150px">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="category-table-body">
+              <tr>
+                <td colspan="3" class="empty">No categories yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/categories.js" defer></script>
+    <script src="../js/logout.js"></script>
+  </body>
+</html>
+
